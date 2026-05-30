@@ -1,0 +1,7 @@
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/producer/OrderProducer.java
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/controller/OrderController.java
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/config/RabbitMQConfig.java
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/RabbitmqDemoApplication.java
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/consumer/OrderConsumer.java
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/consumer/NotificationConsumer.java
+/Users/cefalo_1/Documents/Projects/advance-dev-concepts-springboot/rabbitmq-with-spring/src/main/java/com/demo/rabbitmqdemo/model/OrderMessage.java

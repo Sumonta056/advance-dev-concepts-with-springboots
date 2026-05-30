@@ -1,0 +1,7 @@
+com/demo/rabbitmqdemo/model/OrderMessage.class
+com/demo/rabbitmqdemo/consumer/OrderConsumer.class
+com/demo/rabbitmqdemo/RabbitmqDemoApplication.class
+com/demo/rabbitmqdemo/producer/OrderProducer.class
+com/demo/rabbitmqdemo/controller/OrderController.class
+com/demo/rabbitmqdemo/config/RabbitMQConfig.class
+com/demo/rabbitmqdemo/consumer/NotificationConsumer.class

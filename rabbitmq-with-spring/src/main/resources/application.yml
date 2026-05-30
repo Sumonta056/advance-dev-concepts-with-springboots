@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: rabbitmq-demo
+
+  # RabbitMQ Connection Settings
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+server:
+  port: 8080
+
+# Logging - show detailed logs for our package
+logging:
+  level:
+    com.demo.rabbitmqdemo: INFO
